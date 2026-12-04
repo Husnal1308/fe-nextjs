@@ -7,3 +7,10 @@ Hasil Praktikum Pertemuan 9
 2. localhost:3000/product
    
    ![Halaman Laravel](Gambar/hasil2.png)
+
+Hasil Latihan Mandiri dan Tugas Pertemuan 9
+
+1. localhost:3000/product ---> Komponen Navbar, Label stok habis, dan Tantangan: prop kategori
+   
+   ![Halaman Laravel](Gambar/hasil3.png)
+   
