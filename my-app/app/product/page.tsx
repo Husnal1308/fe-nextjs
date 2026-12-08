@@ -1,5 +1,5 @@
 import React from 'react';
-import Navbar from '../components/Navbar';
+import NavBar from '../components/NavBar';
 import ProductCard from '../components/ProductCard';
 import { products } from '../data/product';
 
@@ -14,8 +14,8 @@ import { products } from '../data/product';
 export default function Home() {
     return (
       <>
-        <Navbar />
         <main className="p-8">
+          <NavBar />
           <div className="grid gap-4">
             {products.map((p) => (
               <ProductCard key={p.id} name={p.name}
