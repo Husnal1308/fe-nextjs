@@ -29,4 +29,10 @@ Hasil Praktikum Pertemuan 12
 2. State Hook
 
    ![Halaman Laravel](Gambar/hasil6.png)
+
+Hasil Praktikum Pertemuan 13
+
+1. Tabel Produk
+
+   ![Halaman Laravel](Gambar/hasil7.png)
    
