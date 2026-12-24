@@ -5,7 +5,7 @@ import { products } from "../data/product";
 
 
 export default function ProductList( ) {
-  const [hanya, setHanya] = useState(false);
+  const [hanya, setHanya] = useState(false); // untuk menyimpan file sementara 
 
   const tampil = hanya ? products.filter((p) => p.stock > 0) : products;
 

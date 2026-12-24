@@ -2,6 +2,7 @@ import React from 'react';
 import NavBar from '../components/NavBar';
 import ProductCard from '../components/ProductCard';
 import { products } from '../data/product';
+import ProductManager from './_views/ProductManager';
 
 // export default function page() {
 //     return(
@@ -16,6 +17,7 @@ export default function Home() {
       <>
         <main className="p-8">
           <NavBar />
+          < ProductManager initial={products} />
           <div className="grid gap-4">
             {products.map((p) => (
               <ProductCard key={p.id} name={p.name}
